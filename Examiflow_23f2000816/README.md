@@ -114,5 +114,3 @@ Examiflow_23f2000816/                  <- root folder (unzips from Examiflow_23f
 Vue is loaded from local files (no CLI/build step – "Vue CLI only if required"), so the components are `.js` files
 that define Vue component objects instead of `.vue` single-file components.
 
-## For your submission
-You still need to write the ≤5-page project report (student details, approach, **AI/LLM declaration**, frameworks, ER diagram above, API list above, video link) and record the demo video. Make sure you can explain the code – the viva includes live changes.
