@@ -1,0 +1,116 @@
+/* EMP – custom styling on top of Bootstrap (no other CSS framework) */
+:root{
+  --emp-navy:#14213d;
+  --emp-blue:#2563eb;
+  --emp-blue-dark:#1e40af;
+  --emp-bg:#f3f5fa;
+  --emp-border:#e3e8f2;
+  --emp-muted:#6b7686;
+  --emp-radius:14px;
+  --emp-shadow:0 1px 2px rgba(20,33,61,.05),0 4px 14px rgba(20,33,61,.06);
+}
+html,body{min-height:100%}
+body{background:var(--emp-bg);color:#1f2a3d;font-size:.95rem;display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}
+h4,h5,h6{color:var(--emp-navy);font-weight:700}
+h4{font-size:1.35rem}
+a{text-decoration:none}
+a:hover{text-decoration:underline}
+.text-muted{color:var(--emp-muted)!important}
+.cursor{cursor:pointer}
+
+/* ---------- navbar ---------- */
+.navbar.bg-primary{background:linear-gradient(90deg,var(--emp-navy),var(--emp-blue-dark))!important;box-shadow:0 2px 10px rgba(20,33,61,.25)}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.4px}
+.brand-logo{width:30px;height:30px;border-radius:8px;background:#fff;display:grid;place-items:center}
+.brand-logo svg{width:20px;height:20px}
+.navbar .nav-link{color:rgba(255,255,255,.78)!important;border-radius:8px;padding:.45rem .75rem!important;margin:0 1px;font-weight:500;transition:background .15s,color .15s}
+.navbar .nav-link:hover{background:rgba(255,255,255,.12);color:#fff!important;text-decoration:none}
+.navbar .nav-link.active{background:rgba(255,255,255,.2);color:#fff!important}
+
+/* ---------- cards ---------- */
+.card{border:1px solid var(--emp-border);border-radius:var(--emp-radius);box-shadow:var(--emp-shadow);background:#fff}
+.card .card{box-shadow:none}
+.card-hover{transition:transform .15s,box-shadow .15s}
+.card-hover:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(20,33,61,.12)}
+
+/* stat cards */
+.stat-card{display:flex;align-items:center;gap:.9rem;padding:1rem 1.1rem;border-radius:var(--emp-radius);background:#fff;border:1px solid var(--emp-border);box-shadow:var(--emp-shadow);height:100%}
+.stat-icon{flex:0 0 46px;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.35rem}
+.stat-card .num{font-size:1.65rem;font-weight:800;line-height:1.1;color:var(--emp-navy)}
+.stat-card>div:last-child{min-width:0}
+.stat-card .lbl{color:var(--emp-muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.2px;font-weight:600;overflow-wrap:break-word}
+.tone-blue .stat-icon{background:#e0ebff}
+.tone-green .stat-icon{background:#dcf5e7}
+.tone-orange .stat-icon{background:#ffeedb}
+.tone-purple .stat-icon{background:#ece4ff}
+.tone-red .stat-icon{background:#ffe3e3}
+.tone-teal .stat-icon{background:#d9f3f5}
+
+/* ---------- page header ---------- */
+.page-header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:1.25rem}
+.page-header h4{margin:0}
+.page-header .sub{color:var(--emp-muted);font-size:.9rem;margin-top:.15rem}
+
+/* ---------- tables ---------- */
+.table{--bs-table-bg:transparent;margin-bottom:0}
+.table thead th{background:#f7f9fd;color:var(--emp-muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.5px;font-weight:700;border-bottom:1px solid var(--emp-border);white-space:nowrap;padding-top:.75rem;padding-bottom:.75rem}
+.table td{border-color:var(--emp-border);vertical-align:middle}
+.table-hover>tbody>tr:hover>*{--bs-table-accent-bg:#f5f8ff}
+.card>.table-responsive{border-radius:var(--emp-radius);overflow-x:auto}
+.table-responsive{overflow-x:auto}
+
+/* ---------- badges / buttons / forms ---------- */
+.badge{border-radius:999px;font-weight:600;padding:.4em .75em;letter-spacing:.2px}
+.btn{border-radius:10px;font-weight:600}
+.btn-sm{border-radius:8px}
+.btn-primary{background:var(--emp-blue);border-color:var(--emp-blue)}
+.btn-primary:hover{background:var(--emp-blue-dark);border-color:var(--emp-blue-dark)}
+.form-control,.form-select{border-radius:10px;border-color:#d5dcea}
+.form-control:focus,.form-select:focus{border-color:var(--emp-blue);box-shadow:0 0 0 .2rem rgba(37,99,235,.15)}
+.form-label{font-weight:600;font-size:.85rem;color:#3a465c;margin-bottom:.3rem}
+.alert{border-radius:12px;border:0}
+
+/* ---------- modal ---------- */
+.modal-backdrop-custom{position:fixed;inset:0;background:rgba(15,23,42,.55);backdrop-filter:blur(2px);z-index:1050;overflow-y:auto;padding:1rem}
+.modal-content{border:0;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal-header{border-bottom:1px solid var(--emp-border)}
+.modal-dialog{max-width:500px;width:100%}
+.modal-dialog.modal-lg{max-width:800px}
+
+/* ---------- toasts ---------- */
+.toast-host{position:fixed;top:76px;right:12px;z-index:2000;width:min(360px,calc(100vw - 24px))}
+.toast-host .alert{box-shadow:0 8px 24px rgba(0,0,0,.18);border-left:5px solid rgba(0,0,0,.25)}
+
+/* ---------- charts ---------- */
+.chart-box{position:relative;height:260px}
+
+/* ---------- empty state ---------- */
+.empty-state{text-align:center;padding:2.5rem 1rem;color:var(--emp-muted)}
+.empty-state .ico{font-size:2.2rem;margin-bottom:.4rem;opacity:.75}
+
+/* ---------- auth screens ---------- */
+.auth-wrap{max-width:900px;margin:2rem auto}
+.auth-card{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:20px;border:0;box-shadow:0 20px 50px rgba(20,33,61,.15)}
+.auth-hero{background:linear-gradient(150deg,var(--emp-navy),var(--emp-blue));color:#fff;padding:2.5rem 2rem;display:flex;flex-direction:column;justify-content:center}
+.auth-hero h2{font-weight:800;color:#fff;font-size:1.7rem}
+.auth-hero ul{list-style:none;padding:0;margin:1.2rem 0 0}
+.auth-hero li{margin-bottom:.7rem;display:flex;gap:.6rem;align-items:flex-start;opacity:.95}
+.auth-hero li span{background:rgba(255,255,255,.18);border-radius:8px;width:28px;height:28px;display:grid;place-items:center;flex:0 0 28px}
+.auth-form{background:#fff;padding:2.5rem 2rem}
+@media(max-width:767px){
+  .auth-card{grid-template-columns:1fr}
+  .auth-hero{padding:1.5rem}
+  .auth-hero ul{display:none}
+  .auth-wrap{margin:.5rem auto}
+}
+
+/* ---------- footer ---------- */
+.site-footer{text-align:center;color:var(--emp-muted);font-size:.8rem;padding:1.2rem 0}
+
+/* ---------- print (scorecard) ---------- */
+@media print{
+  .navbar,.site-footer,.toast-host,.btn{display:none!important}
+  body{background:#fff}
+  .card{box-shadow:none;border:1px solid #ccc}
+}

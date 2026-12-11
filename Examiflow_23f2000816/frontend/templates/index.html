@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examination Management Portal</title>
+  <meta name="theme-color" content="#14213d">
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+  <link rel="icon" href="{{ url_for('static', filename='icon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Jinja2 is used only to serve this entry point; the whole UI is Vue (frontend/src). -->
+  <div id="app"></div>
+  <script src="{{ url_for('static', filename='vendor/vue.global.prod.js') }}"></script>
+  <script src="{{ url_for('static', filename='vendor/vue-router.global.prod.js') }}"></script>
+  <script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script>
+  <script src="/src/api.js"></script>
+  <script src="/src/components/common.js"></script>
+  <script src="/src/components/admin.js"></script>
+  <script src="/src/components/examiner.js"></script>
+  <script src="/src/components/student.js"></script>
+  <script src="/src/app.js"></script>
+</body>
+</html>
